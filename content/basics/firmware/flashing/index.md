@@ -18,23 +18,23 @@ params:
 
 ## RP2040
 
-The RP2040 has a u2f bootloader in ROM (etched into the die) meaning it can't be bricked or overwritten which is great news.
+The RP2040 has a uf2 bootloader in ROM (etched into the die), meaning it can't be bricked or overwritten, which is great news.
 
 ### Enter bootloader mode
 
 To get RP2040 boards into bootloader mode you have to disable the flash on startup. You can accomplish this on [Helios](https://keeb.supply/products/0xcb-helios) by using the reset button / reset pin and pushing it / pulling it to GND for over 500ms (while it's plugged into a PC of course).
 
-The method varies for other boards, but on the [Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) for example you can hold the BOOTSEL button while plugging it in and it should also enter the bootloader.
+The method varies for other boards, but on the [Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/), for example, you can hold the BOOTSEL button while plugging it in and it should also enter the bootloader.
 
-The controller should reboot and enter the bootloader mode automatically - you will see a flash drive pop up on you PC called **RPI-RP2**
+The controller should reboot and enter bootloader mode automatically - you will see a flash drive pop up on your PC called **RPI-RP2**
 
 ### Copy firmware
 
-You can take your `keyboardfirmware.u2f` file and copy it to the mounted drive. It will unmount and reboot itself. If the firmware flashing process succeeded, you will have a working keyboard. If not, please repeat the procedure. Since the bootloader is edged into ROM, it can't be bricked. You are very unlikely to break something.
+You can take your `keyboardfirmware.uf2` file and copy it to the mounted drive. It will unmount and reboot itself. If the firmware flashing process succeeded, you will have a working keyboard. If not, please repeat the procedure. Since the bootloader is etched into ROM, it can't be bricked. You are very unlikely to break something.
 
 ## WCH
 
-WCH chips are low-cost integrated circuits (ICs) that use [FAK firmware](https://github.com/semickolon/fak-config). Getting your firmware onto your board consists of two different steps. You will fork the fak-config repository and use GitHub actions to create your firmware, and after that WCHISP to flash said firmware onto your controller.
+WCH chips are low-cost integrated circuits (ICs) that use [FAK firmware](https://github.com/semickolon/fak-config). Getting your firmware onto your board consists of two different steps. You will fork the fak-config repository and use GitHub Actions to create your firmware, and after that use WCHISP to flash said firmware onto your controller.
 
 ### Setting up WCHISP
 
@@ -56,7 +56,7 @@ Next, you will need to fork the [FAK repository](https://github.com/semickolon/f
 
 ![QMK Toolbox](toolbox.png)
 Download and install [QMK Toolbox](https://github.com/qmk/qmk_toolbox).
-When you open it you can select your keyboardfirmware.hex in the local file dialog (1).
+When you open it, you can select your keyboardfirmware.hex in the local file dialog (1).
 Then select the MCU (2).
 
 Now this part differs per keyboard (different bootloaders, different bootmagic configs), but in general you can hold escape while plugging the board in or press reset while the board is plugged in to enter DFU mode.
@@ -65,15 +65,15 @@ You will see a yellow message in the toolbox console stating that a DFU device c
 
 Now you can press Flash (3) and wait for "Validating... Success"
 
-Your keyboard was flashed succesfully and you are good to go
+Your keyboard was flashed successfully and you are good to go.
 
-Consult your keyboard manu for other methods.
+Consult your keyboard's manual for other methods.
 
-### using make
+### Using make
 
-run this command in the qmk code directory and edit the command to relect you keboard and keymap
+Run this command in the QMK code directory and edit it to reflect your keyboard and keymap:
 `make 0xcb/1337:default:flash`
 
 ## ARM
 
-Please refer to the [RP2040]({{< relref "#RP2040" >}}) guide for u2f (bootloader not in rom) and to the [AVR]({{< relref "#avr-atmega" >}}) guide for dfu-util (you dont have to select the mcu for arm).
+Please refer to the [RP2040]({{< relref "#rp2040" >}}) guide for uf2 (bootloader not in ROM) and to the [AVR]({{< relref "#avr-atmega" >}}) guide for dfu-util (you don't have to select the MCU for ARM).

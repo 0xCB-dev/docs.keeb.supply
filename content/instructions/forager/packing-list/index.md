@@ -22,7 +22,7 @@ params:
 | ------------------------------- | ----------------------------------------------------------------- | ------------------- |
 |                                 |
 | ![PCB](pcbs.png)                | PCBs (Diodes, threaded inserts and battery connector presoldered) | 1 left<br />1 right |
-| ![case](case.png)               | 3D-Printed MJF Case (Magnets and light pipe preinstalled)         | 1                   |
+| ![case](case.png)               | 3D-printed MJF Case (Magnets and light pipe preinstalled)         | 1                   |
 | ![seeed](ble.jpg)               | Seeed XIAO wireless controller                                    | 2                   |
 | ![hotswap](HS-sockets.png)      | hotswap sockets                                                   | 34                  |
 | ![screws](screws.png)           | M2 x 3 mm countersunk screws                                      | 18                  |

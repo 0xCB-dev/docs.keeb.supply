@@ -24,12 +24,12 @@ There are only a few components that need to be soldered for this kit since it c
 
 Before soldering the controller onto the PCB you should check if the correct firmware is on there.
 
-You can find the firmware <a href="https://files.keeb.supply/firmware/Fidrildi/" >here<a>. And instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).
+You can find the firmware <a href="https://files.keeb.supply/firmware/Fidrildi/">here</a>, and instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).
 
-Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#VIAL" >}}).
+Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}).
 ![fidrildi-vial](fidrildi-vial.png)
 
-<br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the controller should go to the top of the PCB. You should see the components of the controller, when it is sitting on the PCB. You should not see any electronic components of the PCB itself.
+<br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the controller should go to the top of the PCB. You should see the components of the controller when it is sitting on the PCB. You should not see any electronic components of the PCB itself.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
 For the LEDs to work you need to solder in the extra pin 25 on the Helios! Please make sure the one inside pin on the bottom left of the controller is soldered as well.
 {{< /callout >}}
@@ -38,14 +38,14 @@ For the LEDs to work you need to solder in the extra pin 25 on the Helios! Pleas
 <br>When you have your controller soldered in, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}) with some tweezers.
 ![fidrildi-matrix](fidrildi-matrix.png)
 
-### HotSwap Sockets
+### Hotswap Sockets
 
-You should solder in the HotSwap sockets next. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#mx" >}}).
+You should solder in the hotswap sockets next. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#mx" >}}).
 ![hs-sockets](hs-sockets-pcb.png)
 
 ## Final Assembly
 
-Start by putting on the rubber feet. We provide 6 feet which you should place in the marked areas on the pcb.
+Start by putting on the rubber feet. We provide 6 feet which you should place in the marked areas on the PCB.
 ![feet](feet-pcb.png)
 
 <br>After that push the switches into the switch plate.

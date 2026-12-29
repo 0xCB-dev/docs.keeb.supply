@@ -1,7 +1,7 @@
 ---
 title: "Firmware"
-description: "Basics about Firmwares."
-summary: "Basics about Firmwares."
+description: "Basics about firmware."
+summary: "Basics about firmware."
 date: 2022-10-01T21:17:03+02:00
 lastmod: 2022-10-01T21:17:03+02:00
 draft: false

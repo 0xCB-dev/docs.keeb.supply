@@ -24,7 +24,7 @@ params:
 | ![PCB](pcb.png)                  | PCB                    | 1        |
 | ![rubber grommets](grommets.png) | Rubber Grommets        | 12       |
 | ![gemini](gemini.png)            | 0xCB Gemini Controller | 1        |
-| ![hs-sockets](HS-sockets.png)    | HotSwap Sockets        | 40       |
+| ![hs-sockets](HS-sockets.png)    | Hotswap Sockets        | 40       |
 | ![diodes](diodes.png)            | Diodes                 | 40       |
 
 ## Case

@@ -23,7 +23,7 @@ The reset button will be the first thing you have to use when getting your Gemin
 
 ## ESD protection
 
-Gemini has an ESD protection chip onboard. This way your controller is protected against electrostatic discharge. The D+ and D- pads can also be used while maintaining ESD protection by using all 4 pads under the usb port to connect an external usb port.
+Gemini has an ESD protection chip onboard. This way your controller is protected against electrostatic discharge. The D+ and D- pads can also be used while maintaining ESD protection by using all 4 pads under the USB port to connect an external USB port.
 ![ESD](ESD.png)
 
 ## Split capability
@@ -33,9 +33,9 @@ Gemini also supports VBUS detection for split keyboards by connecting the jumper
 
 ## LEDs
 
-It features a aRGB LED, that you can program yourself. It's connected to the 3.3V to 5V signal levelshifter ([SN74LVC1T45](https://www.ti.com/product/SN74LVC1T45)) to improve stability and longevity of the LEDs.
-If you want to disable the onboard LED and just control the LEDs conneted to GP16 you skip the first LED in firmware.
-(RP2040.GP16 -> levelshifter -> onboard LED -> Gemini.GP16)
+It features an aRGB LED that you can program yourself. It's connected to the 3.3V to 5V signal level shifter ([SN74LVC1T45](https://www.ti.com/product/SN74LVC1T45)) to improve stability and longevity of the LEDs.
+If you want to disable the onboard LED and just control the LEDs connected to GP16, you can skip the first LED in firmware.
+(RP2040.GP16 -> level shifter -> onboard LED -> Gemini.GP16)
 ![LED](LED.png)
 
 ## Pinout
@@ -50,7 +50,7 @@ If you want to disable the onboard LED and just control the LEDs conneted to GP1
 
 ### Alternate functions
 
-Each pin on the rp2040 serves multiple purposes - enabling extremely flexible I/O:
+Each pin on the RP2040 serves multiple purposes - enabling extremely flexible I/O:
 
 | GPIO | F1       | F2        | F3       | F4     | F5  | F6   | F7   | F8           | F9            |
 | ---- | -------- | --------- | -------- | ------ | --- | ---- | ---- | ------------ | ------------- |

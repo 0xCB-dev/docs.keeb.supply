@@ -20,7 +20,7 @@ params:
 ![beauty](beauty.jpg)
 
 <br>All the layers come with protective film on both sides! You need to remove this film to ensure a nice fit (and cleaner look afterwards...) This is probably the most satisfying part of the whole process!
-![acryl](acryl.jpg)
+![acrylic](acryl.jpg)
 
 <br>While tightening the screws during the assembly process, be sure to not overtighten them. Just screw them together until you feel a bit of resistance. If you overtighten them, the acrylic will break! It is not as durable as for instance the FR4 plates together with the standoffs included in the base kit.
 ![tightening](tightening.jpg)

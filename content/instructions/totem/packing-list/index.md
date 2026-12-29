@@ -30,7 +30,7 @@ params:
 | Image                       | Description               | Quantity            |
 | --------------------------- | ------------------------- | ------------------- |
 |                             |
-| ![case](case.jpg)           | 3D Printed Case           | 1 left<br />1 right |
+| ![case](case.jpg)           | 3D-printed Case           | 1 left<br />1 right |
 | ![standoffs](standoffs.jpg) | M2x9mm standoffs          | 8                   |
 | ![screws](screws.jpg)       | M2x5mm countersunk screws | 16                  |
 | ![feet](feet.jpg)           | rubber feet               | 8                   |
@@ -45,7 +45,7 @@ Depending on the version, there will be different parts included in the kit.
 | Image                 | Description       | Quantity |
 | --------------------- | ----------------- | -------- |
 |                       |
-| ![rp2040](rp2040.jpg) | RP2040 Seeed Xiao | 2        |
+| ![rp2040](rp2040.jpg) | RP2040 Seeed XIAO | 2        |
 | ![trrs](trrs.jpg)     | TRRS jack         | 2        |
 | ![cable](cable.jpg)   | TRRS cable        | 1        |
 
@@ -54,7 +54,7 @@ Depending on the version, there will be different parts included in the kit.
 | Image                 | Description    | Quantity |
 | --------------------- | -------------- | -------- |
 |                       |
-| ![ble](ble.jpg)       | BLE Seeed Xiao | 2        |
+| ![ble](ble.jpg)       | BLE Seeed XIAO | 2        |
 | ![switch](switch.jpg) | power switch   | 2        |
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}

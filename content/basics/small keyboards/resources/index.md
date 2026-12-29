@@ -1,7 +1,7 @@
 ---
 title: "Resources"
-description: "Further reading on small keyboards, keymaps, and firmware-features."
-summary: "Further reading on small keyboards, keymaps, and firmware-features."
+description: "Further reading on small keyboards, keymaps, and firmware features."
+summary: "Further reading on small keyboards, keymaps, and firmware features."
 date: 2022-05-09T22:24:00+01:00
 lastmod: 2022-05-09T22:24:00+01:00
 draft: false
@@ -18,11 +18,11 @@ params:
 
 ## Overview
 
-Below you'll find the small collection of resources used for creating this intro.
+Below you'll find a small collection of resources used for creating this intro.
 
 ### Small Keyboards
 
-- [MrZealot's write-up on his journey into the ergonomic-keyboard rabbithole](https://zealot.hu/absolem/)
+- [MrZealot's write-up on his journey into the ergonomic-keyboard rabbit hole](https://zealot.hu/absolem/)
 
 ### Keymaps
 

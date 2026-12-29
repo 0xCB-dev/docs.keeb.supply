@@ -16,32 +16,32 @@ params:
     robots: ""
 ---
 
-If you are completly new to soldering you might also like this [awesome guide by adafruit](https://learn.adafruit.com/adafruit-guide-excellent-soldering) and this [more in depth tutorial by Kylar Mack](https://kylarmack.com/blogs/news/how-to-solder-metal) (thank's for the recommendation Brendan!).
+If you are completely new to soldering, you might also like this [awesome guide by Adafruit](https://learn.adafruit.com/adafruit-guide-excellent-soldering) and this [more in-depth tutorial by Kylar Mack](https://kylarmack.com/blogs/news/how-to-solder-metal) (thanks for the recommendation, Brendan!).
 
 ## Safety first
 
 - wear eye protection when soldering
-  - flux sometimes sputters and you don't want 350°C acid in you eye.
-  - When using flush cutters the waste is nearly accelerated to earth escape velocity
+  - flux sometimes sputters and you don't want 350°C acid in your eye.
+  - when using flush cutters, the waste is nearly accelerated to earth escape velocity
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-keep the diode legs for hotswapping microcontrollers
+Keep the diode legs for hotswapping microcontrollers
 {{< /callout >}}
 
-- extract the solderfume (its really, really bad for your health)
-- use lead free solder (lead...)
+- extract the solder fumes (they're really, really bad for your health)
+- use lead-free solder (lead...)
 
 ## It's easier with the right tools
 
 Try to avoid cheap solder and flux as most of the time they will make your life harder.
 
-Use some fine tipped soldering iron and not a gutter soldering iron
+Use a fine-tipped soldering iron and not a gutter soldering iron
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-If you are willing to invest / need a new soldering iron anyway, we can recommend the Pinecil V2 (We use them all the time and couldn't be happier)
+If you are willing to invest / need a new soldering iron anyway, we can recommend the Pinecil V2 (we use them all the time and couldn't be happier)
 {{< /callout >}}
 
-Flushcutters are dope!
+Flush cutters are dope!
 
 ## Use the right temperature
 
@@ -59,6 +59,6 @@ It allows the solder to flow nicely and removes+prevents oxidation at the joint.
 
 ## Use the right amount of solder
 
-If you don't use enough solder it's hard to verify if your joint made a good connection. Likewise, is you use too much it's hard to verify that the solder has flown into the pad.
+If you don't use enough solder, it's hard to verify if your joint made a good connection. Likewise, if you use too much, it's hard to verify that the solder has flowed into the pad.
 
 ![joint](solderjoint.png)

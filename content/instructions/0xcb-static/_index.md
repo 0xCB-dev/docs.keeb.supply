@@ -18,6 +18,6 @@ params:
 
 Here you can find the instructions for the 0xCB Static!
 
-Also please read the whole assembly instruction once before building and once during the build to make sure you do everything right!
+Also, please read all of the assembly instructions once before building and once during the build to make sure you do everything right!
 
-If you have any problems during assembly don't hesitate to shoot us an e-mail or ask over at our discord.
+If you have any problems during assembly, don't hesitate to shoot us an e-mail or ask over at our Discord.

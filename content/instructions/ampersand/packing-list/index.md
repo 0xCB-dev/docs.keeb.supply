@@ -1,7 +1,7 @@
 ---
 title: "Packing List"
-description: "These parts should all be included in your Ampersand Keyboard kit!"
-summary: "These parts should all be included in your Ampersand Keyboard kit!"
+description: "These parts should all be included in your Ampersand keyboard kit!"
+summary: "These parts should all be included in your Ampersand keyboard kit!"
 date: 2020-10-06T08:48:45+00:00
 lastmod: 2020-10-06T08:48:45+00:00
 draft: false

@@ -25,24 +25,24 @@ Let's start the assembly with the PCB.
 Before soldering anything on the PCB we should get your controller ready.
 ![pluto](pluto.jpg)
 
-<br>You have to flash the controller. You can find the firmware <a href="https://files.keeb.supply/firmware/NewHorizons/" >here<a>. And instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).<br>
+<br>You have to flash the controller. You can find the firmware <a href="https://files.keeb.supply/firmware/NewHorizons/">here</a>, and instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).<br>
 ![qmk](qmk.jpg)
 
-<br> Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#VIAL" >}}).
+<br> Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}).
 ![vial](vial.jpg)
 
-<br>If it does you have successfully flashed your controller and can move on.
+<br>If it does, you have successfully flashed your controller and can move on.
 
 ### Soldering
 
 There are a few things you absolutely need to solder and a few which are optional. The PCB comes with presoldered SMD components, so the amount of soldering is kept to a minimum.
 
-#### required
+#### Required
 
 Please solder in the headers for the controller. You can find instructions for that [here]({{< ref "/basics/soldering/promicro" >}}). The headers go on the front. That is the side without a graphic.
 ![headerbottom](headerbottom.jpg)
 
-<br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the micro controller, when it is sitting in the PCB.
+<br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the microcontroller when it is sitting in the PCB.
 ![all-soldered](all-soldered.jpg)
 
 <br>When you have your controller soldered in, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}).
@@ -50,13 +50,13 @@ Please solder in the headers for the controller. You can find instructions for t
 
 <br>You also need to solder in switches, but we will go over those once we get to the point later in the assembly process.
 
-#### optional
+#### Optional
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-There are a few features of New Horizons, which you can only use if you soldered in the bottom header with 5 pins. These include the rotary encoder, speaker and LEDs. You need an Elite-C, Pluto, Nice-Nano, Helios, or other similar controllers to utilize these.
+There are a few features of New Horizons that you can only use if you solder in the bottom header with 5 pins. These include the rotary encoder, speaker and LEDs. You need an Elite-C, Pluto, Nice-Nano, Helios, or other similar controllers to utilize these.
 {{< /callout >}}
 
-<br>You can solder in MillMax-Sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#millmax" >}}).
+<br>You can solder in Mill-Max sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#millmax" >}}).
 ![millmax](millmax.jpg)
 
 <br>You can solder in a rotary encoder. You can find instructions for that [here]({{< ref "/basics/soldering/ec11" >}}). The encoder goes on the top right of the PCB where your delete key would be located.
@@ -71,7 +71,7 @@ There are a few features of New Horizons, which you can only use if you soldered
 
 ### Bottom Plate
 
-Let's start assembling the bottom plate with the acrylic feet. Place the feet on the side with the graphic. Use the M2x12mm screws for these and sandwich one big and one small foot together.
+Let's start assembling the bottom plate with the acrylic feet. Place the feet on the side with the graphic. Use the M2x10mm screws for these and sandwich one big and one small foot together.
 ![feet](feet.jpg)
 
 <br>From the other side of the bottom plate take the M2 nuts and screw them in.
@@ -80,21 +80,21 @@ Let's start assembling the bottom plate with the acrylic feet. Place the feet on
 <br>Do this for both sides of the bottom plate.
 ![feetboth](feetboth.jpg)
 
-<br>Now just add the rubber feet onto the acryl feet and at the bottom onto the PCB and you are done.
+<br>Now just add the rubber feet onto the acrylic feet and at the bottom onto the PCB and you are done.
 ![rubberfeet](rubberfeetplaced.jpg)
 
-If you don't want a typing angle, you can just leave the acrylic feet off. This will give you a 0 degree typing angle.
+If you don't want a typing angle, you can just leave the acrylic feet off. This will give you a 0-degree typing angle.
 
 ### PCB assembly
 
 If you are beginning this step we expect you have a fully working PCB in front of you.
 
-<br>For the next steps it's probably useful to open the KLE so you can check where you want everything layout wise. You can find it [here](http://www.keyboard-layout-editor.com/##@@_y:0.25&x:15.75%3B&=BkSpc&\_c=%23274C77%3B&=Insert%3B&@\_y:0.25&x:2.75%3B&=ESC&\_c=%23cccccc%3B&=!%0A1&=%2F@%0A2&=%23%0A3&=$%0A4&=%25%0A5&=%5E%0A6&=%2F&%0A7&=\*%0A8&=(%0A9&=)%0A0&=%2F_%0A-&=+%0A%2F=&\_c=%23274C77&w:2%3B&=Backspace&\_c=%23cccccc%3B&=Delete%3B&@\_x:2.75&c=%23274C77&w:1.5%3B&=Tab&\_c=%23cccccc%3B&=Q&=W&=E&=R&=T&=Y&=U&=I&=O&=P&=%7B%0A%5B&=%7D%0A%5D&\_c=%23274C77&w:1.5%3B&=%7C%0A%5C&\_c=%23cccccc%3B&=PgUp&\_x:1.25&c=%23274C77&w:1.25&h:2&w2:1.5&h2:1&x2:-0.25%3B&=Enter%3B&@\_x:0.25&w:1.25&w2:1.75&l:true%3B&=Caps%20Lock&\_x:1.25&w:1.25&w2:1.75%3B&=Caps%20Lock&\_x:0.5&c=%23cccccc%3B&=A&=S&=D&=F&=G&=H&=J&=K&=L&=%2F:%0A%2F%3B&=%22%0A'&\_c=%23274C77&w:2.25%3B&=Enter&\_c=%23cccccc%3B&=PgDn&\_x:0.25%3B&=%7C%0A%5C%3B&@\_x:0.25&c=%23274C77&w:1.25%3B&=Shift&\_c=%23cccccc%3B&=%3E%0A%3C%0A%0A%7C&\_x:0.25&c=%23274C77&w:2.25%3B&=Shift&\_c=%23cccccc%3B&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&\_c=%23274C77&w:1.75%3B&=Shift&\_c=%236096BA%3B&=%E2%86%91&\_c=%23cccccc%3B&=End%3B&@\_x:2.75&c=%23274C77&w:1.25%3B&=Ctrl&\_c=%236096BA&w:1.25%3B&=Super&\_c=%23A3CEF1&w:1.25%3B&=Alt&\_c=%238B8C89&a:7&w:2.75%3B&=&\_c=%23E7ECEF&a:4&w:1.25%3B&=Super&\_c=%238B8C89&a:7&w:2.25%3B&=&\_c=%23A3CEF1&a:4%3B&=Alt&\_c=%236096BA%3B&=Super&\_c=%23274C77%3B&=Ctrl&\_c=%236096BA%3B&=%E2%86%90&=%E2%86%93&=%E2%86%92%3B&@\_y:0.25&x:2.75&c=%23274C77&a:7&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%238B8C89&w:2.25%3B&=&\_c=%23E7ECEF&w:1.25%3B&=&\_c=%238B8C89&w:2.75%3B&=&\_c=%23A3CEF1%3B&=&\_c=%236096BA%3B&=&\_c=%23274C77%3B&=%3B&@\_x:2.75&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%238B8C89&w:6.25%3B&=&\_c=%23A3CEF1%3B&=&\_c=%236096BA%3B&=&\_c=%23274C77%3B&=%3B&@\_x:2.75%3B&=&\_c=%236096BA%3B&=&\_c=%23A3CEF1%3B&=&\_c=%238B8C89&w:7%3B&=&\_c=%23A3CEF1%3B&=&\_c=%236096BA%3B&=&\_c=%23274C77%3B&=%3B&@\_x:2.75%3B&=&\_c=%236096BA%3B&=&\_c=%238B8C89&w:10%3B&=&\_c=%23274C77%3B&=%3B&@\_x:2.75&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%238B8C89&w:2.75%3B&=&\_c=%23E7ECEF&w:1.25%3B&=&\_c=%238B8C89&w:2.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23aaaaaa&a:4&w:0.5&d:true%3B&=8,6%0A%0A%0A3,5%3B&@\_x:2.75&c=%23274C77&a:7&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%238B8C89&w:2.25%3B&=&\_c=%23E7ECEF&w:1.25%3B&=&\_c=%238B8C89&w:2.75%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23aaaaaa&a:4&w:0.5&d:true%3B&=8,6%0A%0A%0A3,6%3B&@\_x:2.75&c=%23274C77&a:7&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%238B8C89&w:6.25%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23aaaaaa&a:4&w:0.5&d:true%3B&=8,6%0A%0A%0A3,7%3B&@\_x:2.75&c=%23274C77&a:7%3B&=&\_c=%236096BA%3B&=&\_c=%23A3CEF1%3B&=&\_c=%238B8C89&w:7%3B&=&\_c=%23A3CEF1&w:1.25%3B&=&\_c=%236096BA&w:1.25%3B&=&\_c=%23aaaaaa&a:4&w:0.5&d:true%3B&=8,6%0A%0A%0A3,8).
+<br>For the next steps it's probably useful to open the KLE so you can check where you want everything layout-wise. You can find it [here](https://editor.keyboard-tools.xyz/#share=NobwRAdghgtgpmAXGAcnA7gAgBIHsBOAlgF64QDOYAvgDShgAeSAjAKwB0A7KzWAJ5IADOwBMrWmABCAawDKABwDGYGuGXIAxCM4AWAMKdO1XgEkKcfABcwAXTrgmiEVx78ho8bwCisvSrVIYBqKIaHGYACEADoQzCpgAAIxIvEaMQDM8QAkMTrxAKQxrPEAejEAbPEAZDFGvABUMQAc8QAUMQCc8QCUMYLxAPoxALTxANQxALz+YOpB2vqG8ehIIhKSUIrS5PKbCKqzgcGhIeEAInAANnCWCHb0js7cvHNaugZ1YCuIzOyeYAAVKAAIxmrxOpwkAEV4gB1eJeeIAJXiAPiAE14gBVeImeIAeXiAAV4iAYsB4lQYjYwUcFh9liw-hIAD4xKJRWmaCHKCREgDmWPkM0cvzELzp7yWvG+YtcAAtVjKUj8-rx5SrmLwGCrhsIxBIvBBbvhbPZGO5xV8mVb0JqXLxLkhLPgAK5wCR6KDyciYAAyuC2IptrllHmVTO4nu9voDQYOjmErnBEPCAEF4rJ4md4gAxeIAcXi2HiACl4gBpeJ++KIGIAbninJiAHIufMpZ9vs4Dd5jRZ28cTuEBWcIMHEPr-myIByzQ9LcnJYsuyGJLJ5YQAGbWA4p4cSAB8MQAPOyICyJ1OJZp6dLrU4POvNzvBzzwgAteIADXifl4ABq8SSPEKDxAAsvEZ4QLwvDHhA7DxAA-DEAD0g53quqpRrwG7bruASaOUggdOUkgZhIgCJhG+qaGhAAAm84OKsDqHLenaMqqvZgHoLpOnuRzEaR5GcXK66uvIA4CZoabpHoXi5nEMprrwaaXARbFBE0khNHoTRdLwUBCMpj44WAg5eJwXjyfmhlIDoJlibhElSYRWk6XpBlgEZk4mT2-yDrJNlKd59kSGpGmvEJZEUc5kmmtJHYruEvH4PxbkaNFIkSIACYTxIAyYTxIASYRMRapmuAIk7hppbzJXZvkPk55mJZlJExaJT68IFckKSFYbcYO2m6fpnH+RIFlWTZHUDS1Q2eaNLjjS1QW9eEg5ZbFzUZZha33Mx5WOZ1W01Rt00BctPWKWdS0ZXNI0meUR3dcFa0tadN01Tt417WVTznRl71dRdL0fa8d1ed8nCg0cK1XdDRFtdlQPbRx33mo8i3IydiObYNHn3Y1gjw0lDJowuB2NU9b049dWOvLDfUqcdYP4xDLFmRN1kKbTzNHODC0zRlDM8+tNOHYLNVQFL0vxD5DkPkmvCMYgLruhITQ0OU54ZDQxQ-RjzyfRx9WCOL-3Y8JGZm8TGjC9bdN86zAvm68llc7ZlMSyzw1s+VNt257LuCWLgc29LMv1fL3yK2Ayuqx6vAa1rs4p+kmulQbS7sXVoUNf1QcI5bIvA6t9u85o-MPVTQuXYzXEF0Ep1l4O4dS7L9kmTHcdugnYBJ9rEBp0Y+vs1nJP3j5RMO4X7X+7Xr23U7JlQ9PQQB-nNtN6Hq8aK3RmR53aqx86Pfq5rA9py0Ng2EAA).
 
-<br>You should start with the stabilisers. Depending on the layout you will need to put them in at different spots and in differenty quantities.
-![stabiliser](stabiliser.jpg)
+<br>You should start with the stabilizers. Depending on the layout you will need to put them in at different spots and in different quantities.
+![stabilizer](stabiliser.jpg)
 
-<br>After your stabilisers, you can screw in the M2x10 standoffs for the acryl cover.
+<br>After your stabilizers, you can screw in the M2x10 standoffs for the acrylic cover.
 ![acrylstandoffs](acrylstandoffs.jpg)
 
 <br>Now please screw in the M2x5 standoffs into the bottom side of the PCB.
@@ -109,13 +109,13 @@ If you are beginning this step we expect you have a fully working PCB in front o
 <br>After that you can put all of them in.
 ![switchesall](switchesall.jpg)
 
-<br>If you MillMaxed your PCB you are done with the installation otherwise you will need to solder in the switches now.
+<br>If you Mill-Maxed your PCB, you are done with the installation, otherwise you will need to solder in the switches now.
 ![millmax](millmax.jpg)
 
 <br>Put on the acrylic cover with the M2x4mm screws now.
 ![acrylcover](acrylcover.jpg)
 
-<br>Now it is also a good time to test your PCB again. Do a matrix test and test out your encoder and LEDs. After that you can screw on the bottom plate.
+<br>Now is also a good time to test your PCB again. Do a matrix test and test out your encoder and LEDs. After that you can screw on the bottom plate.
 ![bottomscrew](bottomscrew.jpg)
 
 <br>As a last step you can put on your keycaps and you are done!

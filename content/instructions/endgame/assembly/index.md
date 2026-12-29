@@ -29,10 +29,10 @@ Start with soldering all of the diodes in. If you have not soldered diodes befor
 
 #### Controller
 
-If you have bought the kit through KeebSupply, you will receive one 0xCB Gemini controller which is preflashed with the default <a href="https://files.keeb.supply/firmware/ENDGAME/" >firmware<a>.
+If you have bought the kit through KeebSupply, you will receive one 0xCB Gemini controller which is preflashed with the default <a href="https://files.keeb.supply/firmware/ENDGAME/">firmware</a>.
 ![gemini](gemini.png)
 
-<br>You can now solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#pcb-mount" >}}). When you have the PCB in front of you, the USB port should sit in the cutout and the side without the USB port should be on the same side as the HotSwap sockets.
+<br>You can now solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#pcb-mount" >}}). When you have the PCB in front of you, the USB port should sit in the cutout and the side without the USB port should be on the same side as the hotswap sockets.
 ![controller](pcb-controller.png)
 
 <br>When you have your controller soldered in, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}) in VIAL. Use tweezers or other metallic objects for this and short the pads of each key.
@@ -42,11 +42,11 @@ If all of the keys are working properly, you can go ahead and continue with the 
 
 ### Optional
 
-#### HotSwap Sockets
+#### Hotswap Sockets
 
-You can solder in HotSwap Sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
+You can solder in hotswap sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-If you decide to not solder in the HotSwap sockets, you will need to solder in the switches later!
+If you decide to not solder in the hotswap sockets, you will need to solder in the switches later!
 {{< /callout >}}
 ![hs-sockets](pcb-hs-socket.png)
 
@@ -68,7 +68,7 @@ Start by inserting the rubber grommets into the PCB holes that have text around 
 <br>Then put on your keycaps.
 ![caps](board-with-caps.png)
 
-<br>If you have decided to get the 3D printed case, place the board into the case from the bottom and screw in the 4 screws through the remaining holes.
+<br>If you have decided to get the 3D-printed case, place the board into the case from the bottom and screw in the 4 screws through the remaining holes.
 ![screw-in-case](screw-in-case.png)
 
 <br>After that your Endgame is done!

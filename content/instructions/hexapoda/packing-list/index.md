@@ -22,7 +22,7 @@ params:
 | ----------------------------- | --------------- | -------- |
 |                               |
 | ![PCB](hexapoda-pcb.png)      | PCB             | 1        |
-| ![hs-sockets](HS-sockets.png) | HotSwap Sockets | 30       |
+| ![hs-sockets](HS-sockets.png) | Hotswap Sockets | 30       |
 | ![rubber feet](hex-feet.png)  | Rubber Feet     | 8        |
 | ![hex caps](hex-caps.png)     | Hex Keycaps     | 30       |
 

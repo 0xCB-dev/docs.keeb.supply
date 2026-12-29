@@ -18,5 +18,5 @@ params:
 
 Here you can find the instructions for assembling the 0xCB Static acrylic case!
 
-Assembling the case is very easy and straight forward!
+Assembling the case is very easy and straightforward!
 However, if you experience any issues during assembly, don't hesitate to shoot us an e-mail or come over to our Discord server!

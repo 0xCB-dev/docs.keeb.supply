@@ -16,11 +16,11 @@ params:
     robots: ""
 ---
 
-| Image                                  | Part                                 | Description                                                                                                           |
-| -------------------------------------- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-|                                        |                                      |                                                                                                                       |
-| ![fpluto](pluto.jpg)                   | ProMicro compatible micro controller | ProMicro compatible micro controller                                                                                  | You will need to supply your own micro controller. You can use a ProMicro, Elite-C, Helios, Pluto or any other ProMicro compatible controller for this. |     |
-| ![flush-cutters](flush-cutters.webp)   | flush cutters                        | You will need these to cut the legs of the OLED.                                                                      |
-| ![flat-head](flat-head.jpg)            | flat head screwdriver                | You will need a small screw driver for the M2 Screws.                                                                 |
-| ![soldering-iron](soldering-iron.webp) | soldering iron                       | We recommend a good soldering iron!                                                                                   |
-| ![solder](solder.webp)                 | solder                               | Please use high quality solder (flux core or apply flux externally) to make your life easier when soldering this kit! |
+| Image                                  | Part                                | Description                                                                                                                                            |
+| -------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|                                        |                                     |                                                                                                                                                        |
+| ![fpluto](pluto.jpg)                   | ProMicro compatible microcontroller | You will need to supply your own microcontroller. You can use a ProMicro, Elite-C, Helios, Pluto or any other ProMicro compatible controller for this. |
+| ![flush-cutters](flush-cutters.webp)   | flush cutters                       | You will need these to cut the legs of the OLED.                                                                                                       |
+| ![flat-head](flat-head.jpg)            | flat head screwdriver               | You will need a small screwdriver for the M2 screws.                                                                                                   |
+| ![soldering-iron](soldering-iron.webp) | soldering iron                      | We recommend a good soldering iron!                                                                                                                    |
+| ![solder](solder.webp)                 | solder                              | Please use high quality solder (flux core or apply flux externally) to make your life easier when soldering this kit!                                  |

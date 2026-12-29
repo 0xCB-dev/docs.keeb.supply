@@ -20,34 +20,34 @@ params:
 
 ![package](package.png)
 
-This new chip by the Raspberry Pi foundation finally replaces the outdated AVR microcontrollers and expensive/hard-to-get STM32 chips.
-It's low cost coming in at just 1$ p.p. and most importantly it's available in high volume!
+This new chip by the Raspberry Pi Foundation finally replaces the outdated AVR microcontrollers and expensive/hard-to-get STM32 chips.
+It's low-cost, coming in at just $1 apiece, and most importantly it's available in high volume!
 
-The RP2040 features two ARM Cortex-M0+ 32-bit CPUs that operate at 133MHz, along with 264Kb of SRAM.
-For comparison the atmega32u4 chips used in Pro Micros only feature a single 8-bit RISC core operating at 16MHz, along with 2.5KB SRAM (they also have onboard flash, but sadly only 32KB).
+The RP2040 features two ARM Cortex-M0+ 32-bit CPUs that operate at 133MHz, along with 264KB of SRAM.
+For comparison, the atmega32u4 chips used in Pro Micros only feature a single 8-bit RISC core operating at 16MHz, along with 2.5KB SRAM (they also have onboard flash, but sadly only 32KB).
 
-So as you can tell it's a pretty big upgrade from the 32U4 and I/O wise it's also a beast:
+So as you can tell, it's a pretty big upgrade from the 32U4, and I/O-wise it's also a beast:
 
 - 2 × UART, 2 × SPI controllers, 2 × I2C controllers, 16 × PWM channels
 - 1 × USB 1.1 controller and PHY, with host and device support
-- 8 × Programmable I/O (PIO) state machines for custom peripheral
+- 8 × Programmable I/O (PIO) state machines for custom peripherals
 
-The main star is the PIO making the use cases endless. Some options are [ethernet](https://github.com/sandeepmistry/pico-rmii-ethernet), [PIO USB host](https://github.com/sekigon-gonnoc/Pico-PIO-USB) and much, much more.
+The main star is the PIO, making the use cases endless. Some options are [ethernet](https://github.com/sandeepmistry/pico-rmii-ethernet), [PIO USB host](https://github.com/sekigon-gonnoc/Pico-PIO-USB) and much, much more.
 
 ![floorplan](floorplan.png)
 
 ## Power
 
-The rp2040 needs 3.3V power instead of 5V like the 32u4.
+The RP2040 needs 3.3V power instead of 5V like the 32u4.
 
 ### 3.3V
 
-The easiest way to archive this is by using a 3.3V LDO to step down the 5V from the USB port.
+The easiest way to achieve this is by using a 3.3V LDO to step down the 5V from the USB port.
 
 ### 1.1V
 
 You might have spotted the voltage regulator in the floorplan image.
-it provides 1.1V for the cores.
+It provides 1.1V for the cores.
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
 Because of that it is extremely important to place 1μF capacitors directly next to their input and output!
@@ -55,7 +55,7 @@ Because of that it is extremely important to place 1μF capacitors directly next
 
 ## Flash
 
-Because the RP2040 doesn't have built-in storage you need an external 3.3V (Q)SPI flash and you may use up to 128Mb / 16MB of it.
+Because the RP2040 doesn't have built-in storage, you need an external 3.3V (Q)SPI flash, and you may use up to 128Mb / 16MB of it.
 
 ![flash](flash.png)
 
@@ -79,7 +79,7 @@ For hand soldering:
 
 The RP2040 comes with a bootloader etched into ROM (Read Only Memory).
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-This means that you can not brick it!
+This means that you cannot brick it!
 {{< /callout >}}
 
 After that, a second-stage bootloader takes over and runs code from the flash.
@@ -100,7 +100,7 @@ You will see a new flash drive appear on your computer and you can drag and drop
 
 Every GPIO can serve multiple functions thanks to the PIO fabric.
 
-This for example enables you to place full duplex split transport almost anywhere on the chip (see col. F2):
+This, for example, enables you to place a full-duplex split transport almost anywhere on the chip (see col. F2):
 
 | GPIO | F1       | F2        | F3       | F4     | F5  | F6   | F7   | F8           | F9            |
 | ---- | -------- | --------- | -------- | ------ | --- | ---- | ---- | ------------ | ------------- |
@@ -135,9 +135,9 @@ This for example enables you to place full duplex split transport almost anywher
 | 28   | SPI1 RX  | UART0 TX  | I2C0 SDA | PWM6 A | SIO | PIO0 | PIO1 |              | USB VBUS DET  |
 | 29   | SPI1 CSn | UART0 RX  | I2C0 SCL | PWM6 B | SIO | PIO0 | PIO1 |              | USB VBUS EN   |
 
-### QMKs naming for GPIO
+### QMK's naming for GPIO
 
-To reference the RP2040s GPIO you use GP* where * is the GPIO number (not the pin number).
+To reference the RP2040's GPIO you use GP* where * is the GPIO number (not the pin number).
 
 ## Die Shot
 

@@ -18,6 +18,6 @@ params:
 
 Here you can find the instructions for assembling the 0xCB New Horizons.
 
-The PCB comes presoldered with all the SMD components. You just need to solder on the bigger through hole components. This makes it really beginner friendly.
+The PCB comes presoldered with all the SMD components. You just need to solder on the bigger through-hole components. This makes it really beginner-friendly.
 
 However, if you experience any issues during assembly, don't hesitate to shoot us an e-mail or come over to our Discord server!

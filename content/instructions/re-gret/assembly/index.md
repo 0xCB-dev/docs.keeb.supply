@@ -18,13 +18,13 @@ params:
 
 ## Soldering
 
-Depending on if you bought a wireless or wired version there will be different things that you need to solder. We'll start with the steps that are the same for both versions, then cover the differences.
+Depending on whether you bought a wireless or wired version, there will be different things that you need to solder. We'll start with the steps that are the same for both versions, then cover the differences.
 
 ### Both Versions
 
 #### Shift Register
 
-The first component to solder is the shift register. This component has tiny pins and is quite difficult to get right. The dot on the shift register should align with the long line and R on the PCB. If you have not soldered this kind of component before we recommend looking up drag soldering and learning how to do that.
+The first component to solder is the shift register. This component has tiny pins and is quite difficult to get right. The dot on the shift register should align with the long line and R on the PCB. If you have not soldered this kind of component before, we recommend looking up drag soldering and learning how to do that.
 ![shift register](pcb-shift-register.png)
 
 #### Reset Button
@@ -32,9 +32,9 @@ The first component to solder is the shift register. This component has tiny pin
 Solder the reset button next.
 ![reset button](pcb-reset.png)
 
-#### HotSwap Sockets
+#### Hotswap Sockets
 
-Solder the HotSwap sockets next. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
+Solder the hotswap sockets next. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
 ![reset button](pcb-hs-sockets.png)
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
@@ -53,7 +53,7 @@ Solder the top pogo pin that is marked as RST on the back next. Stick it through
 
 #### Controller Standoffs
 
-Next solder the standoffs for your controller. You need to use IC sockets with MillMax pins for this board. Read through [here]({{< ref "/basics/soldering/promicro#header-pins" >}}) if you have not done that before.
+Next solder the standoffs for your controller. You need to use IC sockets with Mill-Max pins for this board. Read through [here]({{< ref "/basics/soldering/promicro#header-pins" >}}) if you have not done that before.
 ![standoffs](pcb-ic-sockets.png)
 
 Please skip to [this part]({{< ref "/instructions/re-gret/assembly#wireless" >}}) now if you are building a wireless Re-gret.
@@ -67,9 +67,9 @@ All of the steps in this paragraph need to be done when assembling the wired var
 
 Before soldering the controller onto the PCB you should check if the correct firmware is on there.
 
-You can find the VIAL firmware <a href="https://files.keeb.supply/firmware/Re-gret/" >here<a>. And instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).
+You can find the VIAL firmware <a href="https://files.keeb.supply/firmware/Re-gret/">here</a>, and instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).
 
-Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#VIAL" >}}).
+Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}).
 ![re-gret-vial](re-gret-vial.png)
 
 <br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#ic-hotswap-sockets" >}}).
@@ -110,16 +110,16 @@ Please double check the polarity of the battery and PCB. If the polarities are n
 
 Before soldering the controller onto the PCB you should check if the correct firmware is on there.
 
-The board comes with a precompiled zmk firmware found <a href="https://files.keeb.supply/firmware/Re-gret/" >here<a>, which is based on the official Re-gret ZMK module. You'll have to set up a ZMK user repo to modify your keymap. Intructions on how to do that are available <a href="https://zmk.dev/docs/user-setup" >here<a>. After that configure the Re-gret ZMK module following <a href="https://github.com/rschenk/zmk-keyboard-re-gret" >this<a>. Instructions on how to flash a controller are available [here]({{< ref "/basics/firmware/flashing" >}}).<br>
+The board comes with a precompiled ZMK firmware found <a href="https://files.keeb.supply/firmware/Re-gret/">here</a>, which is based on the official Re-gret ZMK module. You'll have to set up a ZMK user repo to modify your keymap. Instructions on how to do that are available <a href="https://zmk.dev/docs/user-setup">here</a>. After that, configure the Re-gret ZMK module following <a href="https://github.com/rschenk/zmk-keyboard-re-gret">this</a>. Instructions on how to flash a controller are available [here]({{< ref "/basics/firmware/flashing" >}}).<br>
 
-Solder the controller to the headers now using the MillMax pins. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#ic-hotswap-sockets" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should see the metal shield of the controller, when it is sitting on the PCB.
+Solder the controller to the headers now using the Mill-Max pins. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#ic-hotswap-sockets" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should see the metal shield of the controller when it is sitting on the PCB.
 ![seeed-ble-pcb](pcb-nrf.png)
 
 You can now continue reading the final assembly to proceed.
 
 ## Final Assembly
 
-Start by placing the 3D printed spacer on the PCB and then the FR4 plate.
+Start by placing the 3D-printed spacer on the PCB and then the FR4 plate.
 ![spacer and plate](pcb-stack.png)
 
 Insert the switches that you want to use into the cutouts.
@@ -131,10 +131,10 @@ Screw the 4 standoffs into the stack from the bottom.
 Remove the protective film of the acrylic cover, put it on the standoffs and screw it in from the top.
 ![acrylic-cover-pcb](pcb-stack-acryl.png)
 
-Place the stack into the 3D printed case and screw it in using 8 screws.
+Place the stack into the 3D-printed case and screw it in using 8 screws.
 ![stack-in-case](pcb-stack-case.png)
 
-Put the rubber feet onto the 3d printed case. We provide 6 feet which you can place wherever you want on the bottom side.
+Put the rubber feet onto the 3D-printed case. We provide 6 feet which you can place wherever you want on the bottom side.
 ![feet](case-feet.png)
 
 <br>Put on your preferred keycaps and your Re-gret is done!

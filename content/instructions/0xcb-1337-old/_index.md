@@ -19,7 +19,7 @@ params:
 This is an outdated version of the instructions!!!
 
 Newer revisions of the 1337 come preassembled and don't need instructions anymore.
-If you have bought your Macro Pad after April of 2023 then these instructions are not important for you.
+If you bought your macro pad after April 2023, then these instructions are not important for you.
 
 [New Version]({{< ref "/instructions/0xcb-1337/" >}})
 

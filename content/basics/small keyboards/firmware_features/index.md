@@ -16,13 +16,13 @@ params:
     robots: ""
 ---
 
-## How to use less keys?
+## How to use fewer keys? {#how-to-use-less-keys}
 
 All of the different features here aim at one goal:
 Making the keys we have more powerful.
 
 For this, each key will serve multiple purposes.
-How exactly this is achieved best is very much a matter of personal preference.
+How exactly this is best achieved is very much a matter of personal preference.
 We will show some well-liked options below.
 
 <br />
@@ -36,7 +36,7 @@ Additional layers might be used for numbers, symbols, function keys, navigation,
 A well-known layer-like behavior from normal keyboards is the shift function.
 When the shift button is held (or with caps lock activated), each key of the keyboard will produce different output.
 
-Layer documentations in common firmwares:
+Layer documentation in common firmwares:
 
 - [QMK](https://docs.qmk.fm/#/feature_layers)
 - [ZMK](https://zmk.dev/docs/behaviors/layers)
@@ -44,7 +44,7 @@ Layer documentations in common firmwares:
 
 #### Example
 
-In the image below, you can see an example layout with a default/base layer and an additional layer, that can be accessed by holding the `Esc` key.
+In the image below, you can see an example layout with a default/base layer and an additional layer that can be accessed by holding the `Esc` key.
 While it is held, every other key on the keyboard changes its function.
 
 ![example-layer](layer_example.svg)
@@ -57,7 +57,7 @@ Hold-tap (or tap-hold) refers to a behavior where a keypress results in differen
 Usually this is used to differentiate between _taps_ (short presses with immediate release) and _holds_ (holding the key down for some time before releasing).
 Common use cases include home-row mods (see example below) and layer-taps, where a given layer is activated while the key is pressed, but when tapped quickly, the key produces some other output.
 
-Hold-tap documentations in common firmwares:
+Hold-tap documentation in common firmwares:
 
 - [QMK](https://docs.qmk.fm/#/tap_hold)
 - [ZMK](https://zmk.dev/docs/behaviors/hold-tap)
@@ -65,11 +65,11 @@ Hold-tap documentations in common firmwares:
 
 #### Example
 
-A quich explanation of home-row mods ([in-depth information](https://precondition.github.io/home-row-mods)):
+A quick explanation of home-row mods ([in-depth information](https://precondition.github.io/home-row-mods)):
 
 For the keys on your fingers' homing position (`a``s``d``f` and `j``k``l``;` on standard Qwerty), each key gets a double function.
 When tapped quickly, it simply works as usual.
-When held, instead it becomes one of the modifiers `Shift`, `Ctrl`, `Alt`, `Gui` (`Super`, `Cmd`, or `Win`, depending on your OS).
+When held, it instead becomes one of the modifiers `Shift`, `Ctrl`, `Alt`, `Gui` (`Super`, `Cmd`, or `Win`, depending on your OS).
 So, for typing "Giant Moose", you'd press the following sequence of keys:
 press and hold `j`, `g`, release `j`, `i`, `a`, `n`, `t`, `Space`, press and hold `f`, `m`, release `f`, `o`, `o`, `s`, `e`.
 
@@ -78,9 +78,9 @@ press and hold `j`, `g`, release `j`, `i`, `a`, `n`, `t`, `Space`, press and hol
 ### Combos
 
 Combos produce special results when pressing two (or more) keys at the same time.
-Combos are often used to offload less-often used keys from the base layer, but still have some quickly available.
+Combos are often used to offload less often used keys from the base layer, but still have some quickly available.
 
-Combo documentations in common firmwares:
+Combo documentation in common firmwares:
 
 - [QMK](https://docs.qmk.fm/#/feature_combo)
 - [ZMK](https://zmk.dev/docs/features/combos)
@@ -90,7 +90,7 @@ Combo documentations in common firmwares:
 
 An option for quick deletion combos (combo-keys given with respect to default Qwerty as an example):
 
-Press `u`+`i` to delete a character (`Backspace`), `u`+`o` to delete a word (`Ctrl`+`Backspace`), and `u`+`i`+`o` to delete the entire line (`Home`, hold `Shift`, `End` release `Shift`, `Backspace`).
+Press `u`+`i` to delete a character (`Backspace`), `u`+`o` to delete a word (`Ctrl`+`Backspace`), and `u`+`i`+`o` to delete the entire line (`Home`, hold `Shift`, `End`, release `Shift`, `Backspace`).
 
 <br />
 
@@ -98,7 +98,7 @@ Press `u`+`i` to delete a character (`Backspace`), `u`+`o` to delete a word (`Ct
 
 Sequences are special versions of combos that allow for arbitrary sequences of keys to result in special behavior.
 
-Special sequence documentations in common firmware is usually non-existent, as the behavior can be achieved via specific combo settings.
+Special sequence documentation in common firmware is usually non-existent, as the behavior can be achieved via specific combo settings.
 
 #### Example
 
@@ -108,10 +108,10 @@ When you type "@mail", your keyboard types out your mail address instead.
 
 ### Sticky Keys
 
-Sticky keys and layers (a.k.a. or one-shot keys/mods/layers) work like normal keys but stay pressed until the next keypress.
+Sticky keys and layers (a.k.a. one-shot keys/mods/layers) work like normal keys but stay pressed until the next keypress.
 Sticky keys are a common approach if holding down keys is pain-inducing or you just don't like holding them.
 
-Sticky keys documentations in common firmwares:
+Sticky keys documentation in common firmwares:
 
 - [QMK](https://docs.qmk.fm/#/one_shot_keys)
 - [ZMK](https://zmk.dev/docs/behaviors/sticky-key)
@@ -133,7 +133,7 @@ Then activate one-shot `Ctrl`+`Alt` from that layer and press `Del`.
 Mod-morph refers to changing what a key does depending on which modifiers are active.
 A common example is making Shift+Backspace result in Delete.
 
-Mod-morph documentations in common firmwares:
+Mod-morph documentation in common firmwares:
 
 - [QMK](https://docs.qmk.fm/#/feature_key_overrides)
 - [ZMK](https://zmk.dev/docs/behaviors/mod-morph)
@@ -148,9 +148,9 @@ While `Shift` is held, the `Backspace` key produces `Delete` instead.
 ### Tap Dance
 
 Tap Dance refers to enabling special behavior when a key is pressed a given number of times.
-You could for example make triple pressing E write out your email address, or double pressing Space result in ". " as many mobile keyboards do.
+You could, for example, make triple-pressing E write out your email address, or double-pressing Space result in ". " as many mobile keyboards do.
 
-Tap dance documentations in common firmwares:
+Tap dance documentation in common firmwares:
 
 - [QMK](https://docs.qmk.fm/#/feature_tap_dance)
 - [ZMK](https://zmk.dev/docs/behaviors/tap-dance)
@@ -158,4 +158,4 @@ Tap dance documentations in common firmwares:
 
 #### Example
 
-Double tapping `Space` inserts `.`+`Space` and activates one-shot `Shift`.
+Double-tapping `Space` inserts `.`+`Space` and activates one-shot `Shift`.

@@ -1,7 +1,7 @@
 ---
 title: "USB-C"
-description: "Your USB-C Port is not working?"
-summary: "Your USB-C Port is not working?"
+description: "Your USB-C port is not working?"
+summary: "Your USB-C port is not working?"
 date: 2020-10-13T15:21:01+02:00
 lastmod: 2020-10-13T15:21:01+02:00
 draft: false
@@ -18,10 +18,10 @@ params:
 
 ## Intro
 
-Is your keyboard not working after you soldered everything? Most of the time the USB port has not had enough / too much solder and shorts out.
+Is your keyboard not working after you soldered everything? Most of the time, the USB port has too little / too much solder and shorts out.
 This applies to most through-hole kits...
 
-Here are some simple steps you can follow to exclude different errors:
+Here are some simple steps you can follow to rule out different errors:
 
 ### Use a data cable
 
@@ -33,7 +33,7 @@ If you see a warning that the device is not recognized or draws too much power y
 
 ### Look for USB devices
 
-Check Device manager on Windows:
+Check Device Manager on Windows:
 
 ![devicemanager](device_manager.jpg)
 
@@ -41,11 +41,11 @@ or `dmesg -w` on Unix-like distros when plugging in your board:
 
 ![dmesg](dmesg.png)
 
-you can also use `lsusb` on Linux to check for USB devices specifically:
+You can also use `lsusb` on Linux to check for USB devices specifically:
 
 ![lsusb](lsusb.png)
 
-The ones above are good examples of what it should look like - if you don't see anything, or error messages and you tried to reflash then you should look into the solder joints.
+The ones above are good examples of what it should look like - if you don't see anything, or see error messages, and you have tried to reflash, then you should look into the solder joints.
 
 ### Bad soldering
 
@@ -54,4 +54,4 @@ Please refer to our solder guide [here]({{< relref "basics/soldering/solder-advi
 
 ### Still broken?
 
-Please don't refrain from contacting us for help :)
+Please don't hesitate to contact us for help :)

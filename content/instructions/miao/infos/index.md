@@ -19,7 +19,7 @@ params:
 
 ## Vendors
 
-Here are the Vendors, where you can get Miao.
+Here are the vendors where you can get Miao.
 
 EU:
 
@@ -27,4 +27,4 @@ EU:
 
 US:
 
-- [KiserDesign](https://www.kiserdesigns.com/product/miao)
+- [SaberKeebs](https://saberkeebs.com/products/miao)

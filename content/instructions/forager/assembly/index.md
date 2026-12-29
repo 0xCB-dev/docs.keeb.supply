@@ -30,14 +30,14 @@ Solder the hotswap sockets. You can find instructions for that [here]({{< ref "/
 ### Microcontroller
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-When you buy the kit through KeebSupply you will get preflashed controllers. The controller with the yellow dot on the top is the controller for the left side!!! Orientation is very important here!
+When you buy the kit through KeebSupply, you will get preflashed controllers. The controller with the yellow dot on the top is the controller for the left side!!! Orientation is very important here!
 {{< /callout >}}
 
 <br>After that you just have to solder your controller. You can lay the Seeed XIAO directly onto the PCB and solder it on there. You can find instructions on how to solder a controller directly onto the PCB [here]({{< ref "basics/soldering/promicro#pcb-mount" >}}).
 ![microcontroller](pcb-controller.png)
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-Don't forget to solder the circled BT+ connection on the underside of the Xiao!
+Don't forget to solder the circled BT+ connection on the underside of the XIAO!
 {{< /callout >}}
 ![backpins](pcb-controller-bat.png)
 
@@ -76,7 +76,7 @@ First place the switch plate on top of the side of the PCB without components. M
 <br />Now put on the bottom piece of the case and screw it in.
 ![case_bottom](case-bottom.png)
 
-<br />Put in your rubber feet onto the bottom piece. Make sure to leave space for the tenting feet, if you want to use those.
+<br />Put your rubber feet onto the bottom piece. Make sure to leave space for the tenting feet if you want to use those.
 ![case_bottom_feet](case-bottom-rubber-feet.png)
 
 <br />Put on the keycaps you want to use.

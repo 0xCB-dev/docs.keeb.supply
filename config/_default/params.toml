@@ -1,6 +1,6 @@
 # Hugo
 title = "KeebSupply Docs"
-description = "Here you will find documentations and instructions for everything keeb related. Focusing on products sold at KeebSupply."
+description = "Here you will find documentation and instructions for everything keeb-related, focusing on products sold at KeebSupply."
 images = ["cover.png"]
 
 # mainSections

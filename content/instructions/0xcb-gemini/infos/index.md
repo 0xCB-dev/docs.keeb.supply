@@ -18,7 +18,7 @@ params:
 
 ## Vendors
 
-Here are the Vendors, where you can get Gemini.
+Here are the vendors where you can get Gemini.
 
 EU:
 

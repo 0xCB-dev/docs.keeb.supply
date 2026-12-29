@@ -18,7 +18,7 @@ params:
 
 ## Flashing
 
-The reset button will be the first thing you have to use when getting your Helios. You can reset the board with a short click and enter the bootloader with a long (>500ms) click of the button. This backwards compatiblility also enables you to use reset buttons on existing keyboards for both functions.
+The reset button will be the first thing you have to use when getting your Helios. You can reset the board with a short click and enter the bootloader with a long (>500ms) click of the button. This backwards compatibility also enables you to use reset buttons on existing keyboards for both functions.
 ![reset](reset.jpg)
 
 ## ESD protection
@@ -31,19 +31,19 @@ Helios also supports VBUS detection for split keyboards. Read more about that [h
 
 ## LEDs
 
-It features a default off red power LED and a blue user LED, that you can program yourself. The red power LED can be turned on by bridging this jumper:
+It features a red power LED that is off by default and a blue user LED that you can program yourself. The red power LED can be turned on by bridging this jumper:
 ![jumper-1](jumper-1.jpg)
 
 ## Pin 25
 
 This special pin is level shifted to 5V.
-It features a directional logic level shifter capable of 420 Mbps ([SN74LVC1T45](https://www.ti.com/product/SN74LVC1T45)) making it perfect for driving the digitial in of adressable RGB LEDs with 5V signals - this improves stability and longevity of the LEDs.
+It features a directional logic level shifter capable of 420 Mbps ([SN74LVC1T45](https://www.ti.com/product/SN74LVC1T45)) making it perfect for driving the digital input of addressable RGB LEDs with 5V signals - this improves stability and longevity of the LEDs.
 ![pin-25](pin-25.jpg)
 
 ## VBUS Jumper
 
 This jumper lets you switch between RAW 5V and VBUS 5V.
-If you cut the bridge and solder the top and middle pad the 5V pin will now be connected to VBUS and thus before the fuse and schottky diode. This enables you to connect an external usb port and still profit from Helios' onboard protection.
+If you cut the bridge and solder the top and middle pads, the 5V pin will now be connected to VBUS and thus before the fuse and Schottky diode. This enables you to connect an external USB port and still profit from Helios' onboard protection.
 ![jumper-2](jumper-2.jpg)
 
 ## Pinout
@@ -52,7 +52,7 @@ If you cut the bridge and solder the top and middle pad the 5V pin will now be c
 
 ### Alternate functions
 
-Each pin on the rp2040 serves multiple purposes - enabling extremely flexible I/O:
+Each pin on the RP2040 serves multiple purposes - enabling extremely flexible I/O:
 
 | GPIO | F1       | F2        | F3       | F4     | F5  | F6   | F7   | F8           | F9            |
 | ---- | -------- | --------- | -------- | ------ | --- | ---- | ---- | ------------ | ------------- |

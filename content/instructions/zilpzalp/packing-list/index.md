@@ -21,5 +21,5 @@ params:
 |                             |
 | ![pcb](pcb.jpg)             | PCB                           | 1        |
 | ![diodes](diodes.jpg)       | diodes (sot23 common cathode) | 14       |
-| ![hssockets](hssockets.jpg) | Kailh HotSwap sockets         | 28       |
+| ![hssockets](hssockets.jpg) | Kailh hotswap sockets         | 28       |
 | ![feet](feet.jpg)           | rubber feet                   | 6        |

@@ -25,7 +25,7 @@ There are a few things you absolutely need to solder and a few which are optiona
 All of the steps below need to be done on the right and left half of the board.
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-The reset buttons, trrs jacks and controllers all go on the top side of the keyboard. That is the side, where the HotSwap sockets are NOT on.
+The reset buttons, TRRS jacks and controllers all go on the top side of the keyboard. That is the side where the hotswap sockets are NOT on.
 {{< /callout >}}
 
 #### Reset Buttons
@@ -35,12 +35,12 @@ Solder on the reset buttons.
 
 #### TRRS Jacks
 
-Solder on the TRRS Jacks.
+Solder on the TRRS jacks.
 ![reset buttons](trrs.png)
 
 #### Jumper
 
-There is a jumper located below the controller. You will have to solder the wired or bluetooth jumper depending if you use a wired or wireless microcontroller.
+There is a jumper located below the controller. You will have to solder the wired or Bluetooth jumper depending on whether you use a wired or wireless microcontroller.
 ![jumper](jumper.png)
 
 #### Controller
@@ -48,33 +48,33 @@ There is a jumper located below the controller. You will have to solder the wire
 Before soldering the controllers onto the PCB we should get your controller flashed.
 ![pluto](pluto.jpg)
 
-<br>You can find the firmware <a href="https://files.keeb.supply/firmware/DASBOB/" >here<a>. And instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).<br>
+<br>You can find the firmware <a href="https://files.keeb.supply/firmware/DASBOB/">here</a>, and instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).<br>
 ![qmk](qmk.jpg)
 
-<br> Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#VIAL" >}}).
+<br> Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}).
 ![vial](vial.png)
 
-If it does you have successfully flashed your controller.
+If it does, you have successfully flashed your controller.
 
-<br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the micro controller, when it is sitting in the PCB.
+<br>If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the microcontroller when it is sitting in the PCB.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
 The top two through holes, labelled + and -, are for batteries. If you are using your DASBOB with a wired connection, please do not solder these to the controller.
 {{< /callout >}}
 ![controller](helios.png)
 
-<br>When you have your controller soldered in, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}). Since DASBOB is a split keyboard, you need to plug in the two halves together using the TRRS Cable.
+<br>When you have your controller soldered in, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}). Since DASBOB is a split keyboard, you need to plug in the two halves together using the TRRS cable.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-Do not hotplug the TRRS Cable, when your controllers are plugged into your PC. This can and will damage the board. Always unplug the keyboard from the PC, before plugging the TRRS Cable in.
+Do not hotplug the TRRS cable when your controllers are plugged into your PC. This can and will damage the board. Always unplug the keyboard from the PC before plugging the TRRS cable in.
 {{< /callout >}}
 ![matrix](matrix.png)
 
 ### Optional
 
-#### HotSwap Sockets
+#### Hotswap Sockets
 
-You can solder in HotSwap Sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
+You can solder in hotswap sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-If you decide to not solder in the hot swap sockets, you will need to solder in the switches later!
+If you decide to not solder in the hotswap sockets, you will need to solder in the switches later!
 {{< /callout >}}
 ![kailh](dasbob-hs.png)
 

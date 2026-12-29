@@ -3,6 +3,8 @@
 node_modules
 public
 .wrangler
+.pnpm-store
+.devcontainer.json
 
 # macOS
 **/._*

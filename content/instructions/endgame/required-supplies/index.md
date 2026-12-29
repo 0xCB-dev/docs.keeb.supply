@@ -20,5 +20,5 @@ params:
 | ------------------------------------- | -------------- | --------------------------------------------------------------------------------------------------------------------- |
 |                                       |                |                                                                                                                       |
 | ![soldering-iron](soldering-iron.png) | soldering iron | We recommend a good soldering iron!                                                                                   |
-| ![inbus](inbus.png)                   | Allen key 2mm  | You need an allen key to screw the screws into the 3d printed case.                                                   |
+| ![inbus](inbus.png)                   | Allen key 2mm  | You need an Allen key to screw the screws into the 3D-printed case.                                                   |
 | ![solder](solder.webp)                | solder         | Please use high quality solder (flux core or apply flux externally) to make your life easier when soldering this kit! |

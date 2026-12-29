@@ -23,8 +23,8 @@ params:
 | ![rubber feet](feet.png)         | Rubber Feet                 | 8        |
 | ![cirque](cirque-assembly.png)   | Cirque trackpad assembly    | 1        |
 | ![fpc cable](fpc.png)            | Trackpad Cable              | 1        |
-| ![case](case.png)                | 3D-Printed case             | 1        |
-| ![plate](plate.png)              | 3D-Printed plate            | 1        |
-| ![hs-sockets](HS-sockets.png)    | HotSwap Sockets             | 40       |
+| ![case](case.png)                | 3D-printed case             | 1        |
+| ![plate](plate.png)              | 3D-printed plate            | 1        |
+| ![hs-sockets](HS-sockets.png)    | Hotswap Sockets             | 40       |
 | ![screws short](screw-short.png) | M2x8mm screws               | 6        |
 | ![screws long](screw-long.png)   | M2x12mm screws              | 2        |

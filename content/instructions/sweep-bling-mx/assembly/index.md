@@ -23,7 +23,7 @@ If you do not have experience with soldering, please refer to this [Quick Start 
 Since the PCBs are reversible, make sure that you are soldering on different sides right from the beginning!
 {{< /callout >}}
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-All of the following steps need to be executed on both halves of the keyboard. This will not be pointed out every time again in the following instructions.
+All of the following steps need to be executed on both halves of the keyboard. This will not be pointed out again in the following instructions.
 {{< /callout >}}
 
 ### General Assembly
@@ -37,12 +37,12 @@ Solder the reset buttons.
 
 #### Hotswap Sockets
 
-Turn over the PCB and solder on the hotswap sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
+Turn over the PCB and solder on the hotswap sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#mx" >}}).
 ![hs-sockets](hs-sockets-pcb.png)
 
 #### Solder Jumper
 
-Solder the jumpers around the controller area on each half. make sure to solder the jumpers on the side the hotswap sockets are on.
+Solder the jumpers around the controller area on each half. Make sure to solder the jumpers on the side the hotswap sockets are on.
 ![jumper](jumper-pcb.png)
 
 Please skip to [this part]({{< ref "#wireless" >}}) now if you are building a wireless Sweep.
@@ -59,7 +59,7 @@ You will need to solder in the slide switch to be able to power the keyboard on 
 
 #### Controller Standoffs
 
-Next solder on the standoffs for your controller. You need to use IC sockets with MillMax pins for this board. Read through [here]({{< ref "/basics/soldering/promicro#ic-hotswap-sockets" >}}) if you have not done that before.
+Next solder on the standoffs for your controller. You need to use IC sockets with Mill-Max pins for this board. Read through [here]({{< ref "/basics/soldering/promicro#ic-hotswap-sockets" >}}) if you have not done that before.
 ![standoffs](wireless-sockets.png)
 
 #### Batteries
@@ -72,9 +72,9 @@ If you bought the battery that we suggested, the fit will be quite tight. It's e
 Before soldering the controllers onto the PCB we should get your controller flashed.
 ![nice!nano](nice!nano.png)
 
-Depending on which controller you use you will have to go about flashing them differently. You'll have to set up a ZMK user repo to build your firmware. Intructions on how to do that are available <a href="https://zmk.dev/docs/user-setup" >here<a>. During the <a href="https://zmk.dev/docs/user-setup#keyboard-selection" >keyboard selection step<a> select the Cradio/Sweep. And instructions on how to flash a controller are available [here]({{< ref "/basics/firmware/flashing" >}}).<br>
+Depending on which controller you use, you will have to go about flashing them differently. You'll have to set up a ZMK user repo to build your firmware. Instructions on how to do that are available <a href="https://zmk.dev/docs/user-setup">here</a>. During the <a href="https://zmk.dev/docs/user-setup#keyboard-selection">keyboard selection step</a>, select the Cradio/Sweep. Instructions on how to flash a controller are available [here]({{< ref "/basics/firmware/flashing" >}}).<br>
 
-Solder the controller to the headers now. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the controller, when it is sitting on the PCB.
+Solder the controller to the headers now. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the controller when it is sitting on the PCB.
 ![nice!nano-pcb](nice!nano-pcb.png)
 
 You can now skip to the [Final Assembly]({{< ref "#final-assembly" >}}) to continue.
@@ -98,19 +98,19 @@ Next solder on the standoffs for your controller. Read through [here]({{< ref "/
 Before soldering the controllers onto the PCB we should get your controller flashed.
 ![helios](helios.png)
 
-You can find the firmware <a href="https://files.keeb.supply/firmware/Sweep/" >here<a>. And instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).<br>
+You can find the firmware <a href="https://files.keeb.supply/firmware/Sweep/">here</a>, and instructions on how to flash a controller [here]({{< ref "/basics/firmware/flashing" >}}).<br>
 
-Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#VIAL" >}}).
+Plug in your controller now and see if it pops up in [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}).
 ![vial](sweep-vial.png)
 
-If it does you have successfully flashed your controller.
+If it does, you have successfully flashed your controller.
 
-If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the controller, when it is sitting on the PCB.
+If your controller is working, you can solder it in. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the controller when it is sitting on the PCB.
 ![controller](helios-pcb.png)
 
 When you have your controller soldered in, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}). Since the Sweep is a split keyboard, you need to plug in the two halves together using the TRRS cable.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-Do not hotplug the TRRS cable, when your controllers are plugged into your PC. This can and will damage the board. Always unplug the keyboard from the PC, before plugging the TRRS cable in/out.
+Do not hotplug the TRRS cable when your controllers are plugged into your PC. This can and will damage the board. Always unplug the keyboard from the PC before plugging the TRRS cable in/out.
 {{< /callout >}}
 ![matrix](sweep-matrix.png)
 

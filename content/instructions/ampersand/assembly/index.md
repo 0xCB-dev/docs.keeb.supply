@@ -42,11 +42,11 @@ Production model uses smaller feet than shown.
 ## Build PCB
 
 Solder switches into any of the compatible layouts.
-You can find Instructions on how to solder [here]({{< ref "basics/soldering/tht" >}}).
+You can find instructions on how to solder [here]({{< ref "basics/soldering/tht" >}}).
 ![Layouts](7.jpg)
 
-Stabilizers should be PCB-mounted clip-ins (eg TX stabilizers). Once the PCB is built, the oring can be stretched around the perimeter of the assembly, fitting between the plate and PCB.
-![PCB and oring assembly](6.jpg)
+Stabilizers should be PCB-mounted clip-ins (e.g. TX stabilizers). Once the PCB is built, the o-ring can be stretched around the perimeter of the assembly, fitting between the plate and PCB.
+![PCB and o-ring assembly](6.jpg)
 
 ## Connect the PCB and Daughterboard
 
@@ -55,16 +55,16 @@ Connect the PCB to the daughterboard using the JST connector.
 
 ## Insert PCB assembly into the case
 
-To insert the PCB assembly into the case, pull the assembly towards you and downwards, putting pressure against the blockers. The oring should push up into the PCB/plate. Once the oring along bottom row is sitting on its posts, press the top row down into the case until the oring there is also sitting on its posts.
+To insert the PCB assembly into the case, pull the assembly towards you and downwards, putting pressure against the blockers. The o-ring should push up into the PCB/plate. Once the o-ring along the bottom row is sitting on its posts, press the top row down into the case until the o-ring there is also sitting on its posts.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
 To remove the PCB, pull the top row switches towards you, putting pressure against the blockers. The top row should pop out. Alternatively, use a keycap puller to pull the plate from around the backspace switch cutout.
 {{< /callout >}}
 ![Insert](9.jpg)
 
-## Customise layout/keymap in Vial
+## Customize layout/keymap in VIAL {#customise-layoutkeymap-in-vial}
 
-Download/install/run Vial. Select the layout in which switches were soldered. Customise keymap/QMK settings to taste. See [here]({{< ref "basics/firmware/viaandvial#vial" >}}) for help on how to accomplish that.
+Download/install/run VIAL. Select the layout in which switches were soldered. Customize keymap/QMK settings to taste. See [here]({{< ref "basics/firmware/viaandvial#vial" >}}) for help on how to accomplish that.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-PCBs come preflashed with Vial compatible firmware.
+PCBs come preflashed with VIAL-compatible firmware.
 {{< /callout >}}
-![Vial](10.png)
+![VIAL](10.png)

@@ -27,15 +27,15 @@ Solder the hotswap sockets. You can find instructions for that [here]({{< ref "/
 
 ## Final Assembly
 
-Start by putting in the switches into the PCB and plate. Push the switches through the plate into the PCB. Make sure to orient the plate correctly. The rough surface of the plate should go on top.
+Start by putting the switches into the PCB and plate. Push the switches through the plate into the PCB. Make sure to orient the plate correctly. The rough surface of the plate should go on top.
 ![plate](pcb-switches.png)
 
-<br>Before assembling the rest of the keyboard, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}). As the BadWings V2 is preflashed when you purchase the kit from KeebSupply, the correct firmware should already be on there.
+<br>Before assembling the rest of the keyboard, it is good practice to do a [matrix test]({{< ref "/basics/firmware/viaandvial#matrix-testing" >}}). As the Bad Wings V2 is preflashed when you purchase the kit from KeebSupply, the correct firmware should already be on there.
 ![matrix](matrix.jpeg)
 
 <br>Insert the FPC cable into the Cirque trackpad assembly. The connector on the Cirque is a push-in FPC connector. You can just push the cable into it.
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-Make sure that the blue part of the cable faces to the text on the PCB.
+Make sure that the blue part of the cable faces the text on the PCB.
 {{< /callout >}}
 ![trackpad](cirque-fpc.png)
 
@@ -51,7 +51,7 @@ The connector on the PCB works a bit differently to the one on the Cirque. You n
 <br>Screw the short screws in all of the marked holes.
 ![screws-1](pcb-screws-1-marked.png)
 
-<br>Insert the two longer screws into the two leftover holes. Hold the Cirque trackpad assembly onto the plate while screwing. The screws go through the pcb, plate and then into the Cirque trackpad assembly.
+<br>Insert the two longer screws into the two leftover holes. Hold the Cirque trackpad assembly onto the plate while screwing. The screws go through the PCB, plate and then into the Cirque trackpad assembly.
 ![screws-2](pcb-screws-2-marked.png)
 
 <br>Insert the rubber feet into the cutouts. The red circles indicate mandatory feet, the blue ones are optional.

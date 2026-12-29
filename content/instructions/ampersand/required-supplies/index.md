@@ -1,7 +1,7 @@
 ---
 title: "Required Supplies"
-description: "You will need these supplies to build your Ampersand Keyboard!"
-summary: "You will need these supplies to build your Ampersand Keyboard!"
+description: "You will need these supplies to build your Ampersand keyboard!"
+summary: "You will need these supplies to build your Ampersand keyboard!"
 date: 2020-11-17T19:48:27+01:00
 lastmod: 2020-11-17T19:48:27+01:00
 draft: false

@@ -20,6 +20,6 @@ params:
 
 Here you can find the instructions for assembling the TOTEM by GEIST.
 
-The Kit comes with everything you need, but especially the controller is a bit more difficult to solder.
+The kit comes with everything you need, but the controller in particular is a bit more difficult to solder.
 
 If you experience any issues during assembly, don't hesitate to shoot us an e-mail or come over to our Discord server!

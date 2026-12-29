@@ -1,5 +1,5 @@
 ---
-title: "Quick start Guide"
+title: "Quick Start Guide"
 description: ""
 summary: ""
 date: 2020-10-06T08:48:45+00:00
@@ -33,15 +33,15 @@ And you are done with your macro pad!!!
 The 1337 comes preinstalled with VIAL. If you have never used VIAL please read [this]({{< ref "/basics/firmware/viaandvial#vial" >}}) guide and install it on your computer or open the web version.
 ![vial](vial.png)
 
-<br>When you have the software open your macro pad should pop right up.
+<br>When you have the software open, your macro pad should pop right up.
 ![vial-screen](vial-screen.png)
 
 <br>Now you can play around with all of the features VIAL has to offer.
 
-<br>The two buttons on the right are for the layer navigation. With the two buttons you can cylce up or down through the layers.
+<br>The two buttons on the right are for layer navigation. With the two buttons you can cycle up or down through the layers.
 ![vial-closeup-layer](vial-closeup-layer.png)
 
-<br>Here you can see all buttons that are for the encoder. With the two round buttons you can decide, what should be done, when turning the encoder left or right. With the top right square button you can decide what should be done when pressing the encoder.
+<br>Here you can see all buttons that are for the encoder. With the two round buttons you can decide what should be done when turning the encoder left or right. With the top right square button, you can decide what should be done when pressing the encoder.
 ![vial-closeup-encoder](vial-closeup-encoder.png)
 
 ## OLED
@@ -49,8 +49,8 @@ The 1337 comes preinstalled with VIAL. If you have never used VIAL please read [
 One of the best features of the 1337 is of course the OLED screen.
 ![OLED](OLED.png)
 
-<br>By default it will display things like the layer you are on and if NUM or CAPS lock are enabled.
+<br>By default it will display things like the layer you are on and if NUM or CAPS lock is enabled.
 
-<br>When CAPS lock is enabled your underglow LEDs will turn red.
+<br>When CAPS lock is enabled, your underglow LEDs will turn red.
 
 <br>A hidden feature of the 1337 is the preinstalled game we have added! Navigate to layer 4 and press the encoder knob to access the game.

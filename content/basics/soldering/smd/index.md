@@ -25,7 +25,7 @@ Here we will show you how to solder small diodes. There are single and double di
 Start by adding solder to one of the pads.
 ![single-diodes-1](single-diodes-1.png)
 
-<br>With single diodes it is important to get the orientation right. Please align the line on the Diode with the marking on the PCB.
+<br>With single diodes it is important to get the orientation right. Please align the line on the diode with the marking on the PCB.
 ![single-diodes-2](single-diodes-2.png)
 
 <br>Then just add your component to the pad and heat up the solder again to fix it in place.

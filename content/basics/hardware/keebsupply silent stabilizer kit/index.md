@@ -47,7 +47,7 @@ Before installing your stabilizers, make sure to check the PCB and keycap layout
 The dampening pads are an optional component that you can use on your PCBs. Dampening pads reduce the noise that the stabilizer stem makes when hitting the PCB on the downstroke. They also dampen the feeling of the spacebar.
 ![dampening pads](dampening-pads.png)
 
-When you look at the pads, you will notice that they have one large and one small opening. These openings correspond to the large and small leg that you will find on the stabilizer and the large and small holes that you will find on the PCB.
+When you look at the pads, you will notice that they have one large and one small opening. These openings correspond to the large and small legs that you will find on the stabilizer and the large and small holes that you will find on the PCB.
 ![dampening pads close](dampening-pad-close-text.png)
 
 Stick the dampening pads between the two holes of the PCB, while making sure that the large holes overlap each other.

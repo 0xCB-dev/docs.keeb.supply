@@ -1,5 +1,5 @@
 ---
-title: "HotSwap Sockets"
+title: "Hotswap Sockets"
 description: "How to solder different kinds of hotswap sockets."
 summary: "How to solder different kinds of hotswap sockets."
 date: 2020-10-13T15:21:01+02:00
@@ -16,9 +16,9 @@ params:
     robots: ""
 ---
 
-There are two types of sockets out there. MillMax sockets are nice, because you can solder them into a PCB that only supports solder switches. For Kailh style sockets, you need a special footprint or PCB that supports them.
+There are two types of sockets out there. Mill-Max sockets are nice, because you can solder them into a PCB that only supports solder switches. For Kailh style sockets, you need a special footprint or PCB that supports them.
 
-## MillMax
+## Mill-Max {#millmax}
 
 Get your bag of sockets ready and take them out. Place them all in the holes of the PCB from the top.
 ![socketspcb](socketspcb.jpg)
@@ -38,10 +38,10 @@ Kailh style hotswap sockets need a special footprint to work. The holes where th
 
 ### MX
 
-When placing the hotswap sockets into the PCB it is important that you pay close attention to the orientation of the socket! Here you can see the right way around. As you can see the socket forms around the big hole in the center.
+When placing the hotswap sockets into the PCB, it is important that you pay close attention to the orientation of the socket! Here you can see the right way around. As you can see the socket forms around the big hole in the center.
 ![socket-right](socket-right.jpg)
 
-<br />Your socket should not look like this! This is the wrong way around. You are covering two of the switch holes.That way you will not be able to put in your switch.
+<br />Your socket should not look like this! This is the wrong way around. You are covering two of the switch holes. That way, you will not be able to put in your switch.
 ![socket-wrong](socket-wrong.jpg)
 
 <br />After putting in your socket, you can just add solder to the two pads at the side. You probably need to add quite a bit, because of the large area you need to fill.
@@ -52,5 +52,5 @@ When placing the hotswap sockets into the PCB it is important that you pay close
 
 ### Choc low profile
 
-Soldering choc low profile sockets is the same as MX sockets. The orientation is not reversible tho! You need to pay close attention as to putting them in the right way in.
+Soldering choc low profile sockets is the same as MX sockets. The orientation is not reversible though! You need to pay close attention to putting them in the right way.
 ![hotswap_02](hotswap_02.jpg)

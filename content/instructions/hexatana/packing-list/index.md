@@ -23,7 +23,7 @@ params:
 |                               |
 | ![PCB](hexatana-pcb.png)      | PCB                    | 1        |
 | ![gemini](gemini.png)         | 0xCB Gemini Controller | 1        |
-| ![hs-sockets](HS-sockets.png) | HotSwap Sockets        | 40       |
+| ![hs-sockets](HS-sockets.png) | Hotswap Sockets        | 40       |
 | ![rubber feet](hex-feet.png)  | Rubber Feet            | 8        |
 | ![hex caps](hex-caps.png)     | Hex Keycaps            | 36       |
 
