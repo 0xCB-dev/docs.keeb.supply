@@ -28,7 +28,7 @@ Below you'll find a small collection of resources used for creating this intro.
 
 - [Keyboard layouts doc](https://docs.google.com/document/d/1_a5Nzbkwyk1o0bvTctZrtgsee9jSP-6I0q3A0_9Mzm0/edit#heading=h.3hiuwosa8bjf)
 - [Letters on thumb keys](https://precondition.github.io/pressing-e-with-the-thumb)
-- [Tool for visualizing common layout metrics](https://clemenpine.github.io/keysolve-web/)
+- [Tool for visualizing common layout metrics](https://reeve.garden/keysolve-web/)
 
 ### Firmware Features
 
@@ -37,6 +37,6 @@ Below you'll find a small collection of resources used for creating this intro.
 
 #### Firmware Documentation
 
-- [QMK Documentation](https://docs.qmk.fm/#/)
+- [QMK Documentation](https://docs.qmk.fm/)
 - [ZMK Documentation](https://zmk.dev/docs)
-- [KMK Documentation](https://github.com/KMKfw/kmk_firmware/tree/master/docs/en#documentation-index)
+- [KMK Documentation](https://github.com/KMKfw/kmk_firmware/tree/main/docs/en#documentation-index)

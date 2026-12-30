@@ -24,7 +24,7 @@ params:
 > [...]
 > What matters is not how well the layout fits the metrics, it's how well the metrics fit you.
 
--- _semi_ in [the blog post "200 wpm - final reflection on Semimak"](https://semilin.github.io/posts/200-wpm---final-reflection-on-Semimak.html)
+-- _semi_ in [the blog post "200 WPM - Final Reflection on Semimak"](https://www.semilin.dev/blog/final-reflection-on-semimak)
 
 Let's rip off the bandaid quickly: the Qwerty layout is usually not considered a good layout.
 In fact, it's said to be a rather bad one.

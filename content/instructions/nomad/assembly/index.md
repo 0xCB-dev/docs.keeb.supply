@@ -23,7 +23,7 @@ If you do not have experience with soldering, please refer to this [Quick Start 
 All of the following steps need to be executed on both halves of the keyboard. This will not be pointed out again in the following instructions.
 {{< /callout >}}
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-Since the Nomad has a reversible PCB that is the same on both sides, we suggest having both PCBs next to each other with the top side also facing up. Make sure that you do not confuse them and put all of the pieces on the correct side.
+Since the Nomad has a reversible PCB that is the same on both sides, we suggest having both PCBs next to each other with the top side facing up. Make sure that you do not confuse them and put all of the pieces on the correct side.
 {{< /callout >}}
 
 ### Reset Buttons

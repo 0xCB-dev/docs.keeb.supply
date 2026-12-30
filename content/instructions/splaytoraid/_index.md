@@ -16,7 +16,9 @@ params:
     robots: ""
 ---
 
-Here you can find the instructions for assembling the Splaytoraid.
+{{< callout context="note" title="Note" icon="outline/info-circle" >}}
+These instructions are for the original Splaytoraid kit that you solder and assemble yourself. The [Splaytoraid R2](https://keeb.supply/products/splaytoraid-messenger-edition) comes fully assembled, so you only need to add switches and keycaps.
+{{< /callout >}}
 
 The PCB comes presoldered with all the small SMD components. You just need to solder on bigger components like hotswap sockets and a ProMicro.
 

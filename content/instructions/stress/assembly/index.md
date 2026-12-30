@@ -33,9 +33,9 @@ The buttons in the two different versions are different! The ones in the barebon
 <br>After that you can solder on your controller. You can lay the Waveshare Zero compatible controller directly onto the PCB and solder it on there. You can find instructions on how to solder a controller directly onto the PCB [here]({{< ref "basics/soldering/promicro#pcb-mount" >}}).
 ![controller](controller.jpg)
 
-<br>You should now test if your PCB is fully working. You need to flash the controllers with a version of GP2040, a firmware for fightpads, that you can find [here](https://files.keeb.supply/firmware/Stress/). Please read through the docs [here](https://gp2040-ce.info/#/) to make yourself familiar with the software.
+<br>You should now test if your PCB is fully working. You need to flash the controller with a version of GP2040, a firmware for fightpads, that you can find [here](https://files.keeb.supply/firmware/Stress/). Please read through the docs [here](https://gp2040-ce.info/#/) to make yourself familiar with the software.
 
-A good tester can be found [here](https://gamepad-tester.com/).
+A good tester can be found [here](https://hardwaretester.com/gamepad).
 
 <br>Skip to the next section depending on the kit you have:
 <br>[barebones version]({{< ref "/instructions/stress/assembly#barebones-assembly" >}})

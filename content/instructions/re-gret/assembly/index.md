@@ -35,7 +35,7 @@ Solder the reset button next.
 #### Hotswap Sockets
 
 Solder the hotswap sockets next. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
-![reset button](pcb-hs-sockets.png)
+![hotswap sockets](pcb-hs-sockets.png)
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
 Turn over the PCB now!
@@ -44,7 +44,7 @@ Turn over the PCB now!
 #### Diodes
 
 Solder the diodes next. Read through [here]({{< ref "/basics/soldering/smd#single-diodes" >}}) if you have not done this before.
-![reset button](pcb-diodes.png)
+![diodes](pcb-diodes.png)
 
 #### Pogo Pin
 

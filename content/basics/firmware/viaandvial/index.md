@@ -52,8 +52,8 @@ If your board has no VIAL firmware available yet, or you'd like to enable/disabl
 
 ### Overview
 
-VIA also allows changing keycodes on the fly, macros, combos, basic RGB support, and layout switching.
-It does not support QMK magic, rotary encoders, MIDI, or RGB Matrix, unlike VIAL which supports all of these.
+VIA also allows changing keycodes on the fly, macros, layout switching, remapping rotary encoders, and controlling the lighting, including RGB Matrix. Which of these you can use depends on your keyboard's firmware and its VIA definition.
+Unlike VIAL, it has no menus for combos, tap dances, or MIDI keycodes.
 
 VIA also does **not** offer the security provided by VIAL, which makes your board vulnerable to the injection of malicious macros that can, for example, result in privilege escalation.
 
@@ -63,7 +63,7 @@ One aspect favoring VIA right now is that its user base is currently larger, mak
 
 - make sure your board has a VIA firmware [flashed]({{< relref "flashing" >}}) - ready-made ones are available [here](https://www.caniusevia.com/docs/download_firmware)
 
-- download VIA [here](https://github.com/the-via/releases/releases) - there is also a web version available [here](https://usevia.app/#/)
+- open the VIA web app [here](https://usevia.app/) - the [desktop app](https://github.com/the-via/releases/releases) is deprecated and may not support current features
 
 - your board will show up and display its current mapping
 

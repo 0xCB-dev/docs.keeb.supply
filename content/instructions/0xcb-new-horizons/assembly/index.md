@@ -53,7 +53,7 @@ Please solder in the headers for the controller. You can find instructions for t
 #### Optional
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-There are a few features of New Horizons that you can only use if you solder in the bottom header with 5 pins. These include the rotary encoder, speaker and LEDs. You need an Elite-C, Pluto, Nice-Nano, Helios, or other similar controllers to utilize these.
+There are a few features of New Horizons that you can only use if you solder in the bottom header with 5 pins. These include the rotary encoder, speaker and LEDs. You need an Elite-C, Pluto, nice!nano, Helios, or other similar controllers to utilize these.
 {{< /callout >}}
 
 <br>You can solder in Mill-Max sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#millmax" >}}).

@@ -35,7 +35,7 @@ Solder the reset buttons.
 #### Hotswap Sockets
 
 Solder the hotswap sockets. You can find instructions for that [here]({{< ref "/basics/soldering/hotswap#choc-low-profile" >}}).
-<br>Skip this step if you're building the Choc V2 version.
+<br>Skip this step if you're building the Choc V2 version (Sweep High).
 ![hs-sockets](hs-sockets-pcb.png)
 
 <br>Please skip to [this part]({{< ref "#wireless" >}}) now if you are building a wireless Sweep.
@@ -65,7 +65,7 @@ If you bought the battery that we suggested, the fit will be quite tight. It's e
 Before soldering the controllers onto the PCB we should get your controller flashed.
 ![nice!nano](nice!nano.png)
 
-Depending on which controller you use, you will have to go about flashing them differently. You'll have to set up a ZMK user repo to build your firmware. Instructions on how to do that are available <a href="https://zmk.dev/docs/user-setup">here</a>. During the <a href="https://zmk.dev/docs/user-setup#keyboard-selection">keyboard selection step</a>, select the Cradio/Sweep. Instructions on how to flash a controller are available [here]({{< ref "/basics/firmware/flashing" >}}).<br>
+Depending on which controller you use, you will have to go about flashing them differently. You'll have to set up a ZMK user repo to build your firmware. Instructions on how to do that are available <a href="https://zmk.dev/docs/user-setup">here</a>. During the <a href="https://zmk.dev/docs/user-setup#add-a-keyboard">keyboard selection step</a>, select the Cradio/Sweep. Instructions on how to flash a controller are available [here]({{< ref "/basics/firmware/flashing" >}}).<br>
 
 Solder the controller to the headers now. Instructions on how to do that can be found [here]({{< ref "/basics/soldering/promicro#promicro" >}}). When you have the PCB in front of you, the USB port should go to the top of the PCB. You should not see the components of the controller when it is sitting on the PCB.
 ![nice!nano-pcb](nice!nano-pcb.png)
@@ -114,8 +114,8 @@ You can now continue reading the Final Assembly to proceed.
 Start by putting on the rubber feet. We provide 4 feet per side which you can place wherever you want.
 ![feet](rubber-feet-pcb.png)
 
-<br>Please skip to [this part]({{< ref "#choc-v1" >}}) now if you are building a Choc V1 Sweep.
-<br>Please skip to [this part]({{< ref "#choc-v2" >}}) now if you are building a Choc V2 Sweep.
+<br>Please skip to [this part]({{< ref "#choc-v1" >}}) now if you are building a Choc V1 Sweep (Sweep Bling LP).
+<br>Please skip to [this part]({{< ref "#choc-v2" >}}) now if you are building a Choc V2 Sweep (Sweep High).
 
 ### Choc V1
 

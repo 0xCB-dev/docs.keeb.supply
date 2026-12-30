@@ -36,7 +36,7 @@ Solder on the reset buttons.
 #### TRRS Jacks
 
 Solder on the TRRS jacks.
-![reset buttons](trrs.png)
+![trrs jacks](trrs.png)
 
 #### Jumper
 

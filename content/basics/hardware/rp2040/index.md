@@ -50,7 +50,7 @@ You might have spotted the voltage regulator in the floorplan image.
 It provides 1.1V for the cores.
 
 {{< callout context="note" title="Note" icon="outline/info-circle" >}}
-Because of that it is extremely important to place 1μF capacitors directly next to their input and output!
+Because of that it is extremely important to place 1μF capacitors directly next to its input and output!
 {{< /callout >}}
 
 ## Flash

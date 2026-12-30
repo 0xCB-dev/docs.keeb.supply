@@ -15,5 +15,3 @@ params:
     canonical: ""
     robots: ""
 ---
-
-Here you can find the instructions for assembling the DASBOB.

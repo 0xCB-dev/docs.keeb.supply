@@ -20,7 +20,7 @@ params:
 
 ### Choc V1 Version
 
-These parts are included in all Choc V1 versions of the kit.
+These parts are included in all Choc V1 versions of the kit (Sweep Bling LP).
 | Image | Description | Quantity |
 | ----------------------------- | --------------- | -------- |
 | |
@@ -31,7 +31,7 @@ These parts are included in all Choc V1 versions of the kit.
 
 ### Choc V2 Version
 
-These parts are included in all Choc V2 versions of the kit.
+These parts are included in all Choc V2 versions of the kit (Sweep High).
 | Image | Description | Quantity |
 | ----------------------------- | --------------- | -------- |
 | |

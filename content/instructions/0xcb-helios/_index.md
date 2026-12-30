@@ -15,5 +15,3 @@ params:
     canonical: ""
     robots: ""
 ---
-
-Here you can find the quick start guide for the 0xCB Helios.

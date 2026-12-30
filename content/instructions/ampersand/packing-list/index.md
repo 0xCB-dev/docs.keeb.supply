@@ -24,6 +24,7 @@ params:
 | ---------------------------- | -------- |
 |                              |          |
 | C3 Unified Daughterboard     | 1        |
+| JST-SH cable, 100mm          | 1        |
 | Blasted Brass Weight         | 1        |
 | M2x3mm screws                | 4        |
 | Polycarbonate case           | 1        |
@@ -31,3 +32,4 @@ params:
 | 178mm x 185mm x 3.5mm o-ring | 1        |
 | PCB                          | 1        |
 | POM Plate                    | 1        |
+| Adhesive feet (not pictured) | 4        |

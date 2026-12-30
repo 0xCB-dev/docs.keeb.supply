@@ -92,7 +92,7 @@ Please clip off the legs of the TRRS jack as short as possible. The case is desi
 
 ### BLUETOOTH
 
-You will only need to solder these parts when building the wired version of the TOTEM.
+You will only need to solder these parts when building the Bluetooth version of the TOTEM.
 
 #### POWER SWITCH
 
@@ -154,7 +154,7 @@ We're using the transparent version of the case, so it's easier to see where eve
 
 ## FINAL BUILD
 
-When you buy the kit through KeebSupply, the TOTEM comes preflashed with a [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}) config. The keyboard should pop right up when plugging it in.
+When you buy the kit through KeebSupply, the TOTEM comes preflashed. The wired version uses a [VIAL]({{< ref "/basics/firmware/viaandvial#vial" >}}) config and should pop right up when plugging it in. The Bluetooth version runs ZMK, so it will not show up in VIAL.
 
 This is what the final keyboard will probably look like.
 ![final](final.jpg)

@@ -38,9 +38,9 @@ When the shift button is held (or with caps lock activated), each key of the key
 
 Layer documentation in common firmwares:
 
-- [QMK](https://docs.qmk.fm/#/feature_layers)
-- [ZMK](https://zmk.dev/docs/behaviors/layers)
-- [KMK](https://github.com/KMKfw/kmk_firmware/blob/master/docs/en/layers.md)
+- [QMK](https://docs.qmk.fm/feature_layers)
+- [ZMK](https://zmk.dev/docs/keymaps/behaviors/layers)
+- [KMK](https://github.com/KMKfw/kmk_firmware/blob/main/docs/en/layers.md)
 
 #### Example
 
@@ -59,15 +59,15 @@ Common use cases include home-row mods (see example below) and layer-taps, where
 
 Hold-tap documentation in common firmwares:
 
-- [QMK](https://docs.qmk.fm/#/tap_hold)
-- [ZMK](https://zmk.dev/docs/behaviors/hold-tap)
-- [KMK](https://github.com/KMKfw/kmk_firmware/blob/master/docs/en/holdtap.md)
+- [QMK](https://docs.qmk.fm/tap_hold)
+- [ZMK](https://zmk.dev/docs/keymaps/behaviors/hold-tap)
+- [KMK](https://github.com/KMKfw/kmk_firmware/blob/main/docs/en/holdtap.md)
 
 #### Example
 
 A quick explanation of home-row mods ([in-depth information](https://precondition.github.io/home-row-mods)):
 
-For the keys on your fingers' homing position (`a``s``d``f` and `j``k``l``;` on standard Qwerty), each key gets a double function.
+For the keys on your fingers' homing position (`a` `s` `d` `f` and `j` `k` `l` `;` on standard Qwerty), each key gets a double function.
 When tapped quickly, it simply works as usual.
 When held, it instead becomes one of the modifiers `Shift`, `Ctrl`, `Alt`, `Gui` (`Super`, `Cmd`, or `Win`, depending on your OS).
 So, for typing "Giant Moose", you'd press the following sequence of keys:
@@ -82,9 +82,9 @@ Combos are often used to offload less often used keys from the base layer, but s
 
 Combo documentation in common firmwares:
 
-- [QMK](https://docs.qmk.fm/#/feature_combo)
-- [ZMK](https://zmk.dev/docs/features/combos)
-- [KMK](https://github.com/KMKfw/kmk_firmware/blob/master/docs/en/combos.md)
+- [QMK](https://docs.qmk.fm/features/combo)
+- [ZMK](https://zmk.dev/docs/keymaps/combos)
+- [KMK](https://github.com/KMKfw/kmk_firmware/blob/main/docs/en/combos.md)
 
 #### Example
 
@@ -113,9 +113,9 @@ Sticky keys are a common approach if holding down keys is pain-inducing or you j
 
 Sticky keys documentation in common firmwares:
 
-- [QMK](https://docs.qmk.fm/#/one_shot_keys)
-- [ZMK](https://zmk.dev/docs/behaviors/sticky-key)
-- [KMK](https://github.com/KMKfw/kmk_firmware/blob/master/docs/en/oneshot.md)
+- [QMK](https://docs.qmk.fm/one_shot_keys)
+- [ZMK](https://zmk.dev/docs/keymaps/behaviors/sticky-key)
+- [KMK](https://github.com/KMKfw/kmk_firmware/blob/main/docs/en/sticky_keys.md)
 
 #### Example
 
@@ -135,8 +135,8 @@ A common example is making Shift+Backspace result in Delete.
 
 Mod-morph documentation in common firmwares:
 
-- [QMK](https://docs.qmk.fm/#/feature_key_overrides)
-- [ZMK](https://zmk.dev/docs/behaviors/mod-morph)
+- [QMK](https://docs.qmk.fm/features/key_overrides)
+- [ZMK](https://zmk.dev/docs/keymaps/behaviors/mod-morph)
 - [KMK (hack by yours truly, not officially supported yet)](https://github.com/KMKfw/kmk_firmware/issues/409#issuecomment-1468757881)
 
 #### Example
@@ -152,9 +152,9 @@ You could, for example, make triple-pressing E write out your email address, or 
 
 Tap dance documentation in common firmwares:
 
-- [QMK](https://docs.qmk.fm/#/feature_tap_dance)
-- [ZMK](https://zmk.dev/docs/behaviors/tap-dance)
-- [KMK](https://github.com/KMKfw/kmk_firmware/blob/master/docs/en/tapdance.md)
+- [QMK](https://docs.qmk.fm/features/tap_dance)
+- [ZMK](https://zmk.dev/docs/keymaps/behaviors/tap-dance)
+- [KMK](https://github.com/KMKfw/kmk_firmware/blob/main/docs/en/tapdance.md)
 
 #### Example
 
